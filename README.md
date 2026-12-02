@@ -68,6 +68,7 @@
 A small sample — full case studies live on [ankurhalder.com](https://ankurhalder.com).
 
 - **EDUVERSA** — open-source education platform; full-stack MERN, deployed on Vercel.
+- **codebase-snapshot** — local CLI + MCP server that turns a repository into verifiable, secret-redacted context for Claude, Cursor and CI. [GitHub](https://github.com/ankurhalder/codebase-snapshot) · [npm](https://www.npmjs.com/package/codebase-snapshot) · [docs](https://ankurhalder.github.io/codebase-snapshot/)
 - **ankurhalder.com** — this portfolio. Next.js 16 + MongoDB + Redis, custom Developer Chronicle with live GitHub data and an end-to-end CMS.
 - **Engive widget** — embeddable GitHub-stats cards. Engineered for GitHub README (CSP-friendly SVG), blogs, docs, and custom portfolios.
 - **Civic-issue reporting platform** — Django REST + React Native; offline-first sync and an admin moderation queue.
